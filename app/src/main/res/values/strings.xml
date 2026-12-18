@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Family Tree</string>
+
+    <!-- Navigation -->
+    <string name="scr_tab_tree">Tree</string>
+    <string name="scr_tab_people">People</string>
+    <string name="scr_tab_events">Events</string>
+    <string name="scr_tab_settings">Settings</string>
+
+    <!-- Shared screen labels -->
+    <string name="scr_unknown_person">Unknown</string>
+    <string name="scr_cancel">Cancel</string>
+    <string name="scr_ok">OK</string>
+    <string name="scr_close">Close</string>
+    <string name="scr_delete">Delete</string>
+    <string name="scr_undo">Undo</string>
+    <string name="scr_save">Save</string>
+    <string name="scr_saving">Saving…</string>
+
+    <!-- Sex -->
+    <string name="scr_sex_male">Male</string>
+    <string name="scr_sex_female">Female</string>
+    <string name="scr_sex_other">Other</string>
+    <string name="scr_sex_unknown">Unknown</string>
+
+    <!-- Tree -->
+    <string name="scr_tree_eyebrow">THE LINEAGE</string>
+    <string name="scr_tree_title">Tree</string>
+    <string name="scr_tree_perspective_label">Perspective</string>
+    <string name="scr_tree_no_perspective">None</string>
+    <string name="scr_tree_up">Up</string>
+    <string name="scr_tree_down">Down</string>
+    <string name="scr_tree_reset_view">Reset view</string>
+    <string name="scr_tree_empty">No family members yet</string>
+    <string name="scr_tree_empty_viewer_hint">Unlock editing in Settings to add people.</string>
+    <string name="scr_tree_empty_editor_hint">Add the first person to start your tree.</string>
+    <string name="scr_tree_open_settings">Open Settings</string>
+    <string name="scr_tree_add_first_person">Add first person</string>
+    <string name="scr_tree_decrease_up">Decrease ancestor depth</string>
+    <string name="scr_tree_increase_up">Increase ancestor depth</string>
+    <string name="scr_tree_decrease_down">Decrease descendant depth</string>
+    <string name="scr_tree_increase_down">Increase descendant depth</string>
+    <string name="scr_perspective_picker_title">Choose perspective</string>
+    <string name="scr_perspective_picker_empty">No people yet</string>
+
+    <!-- People -->
+    <string name="scr_people_eyebrow">THE KINSHIP</string>
+    <string name="scr_people_title">People</string>
+    <plurals name="scr_people_count">
+        <item quantity="one">%1$d person</item>
+        <item quantity="other">%1$d people</item>
+    </plurals>
+    <string name="scr_add_person">Add person</string>
+    <string name="scr_people_empty">No people yet</string>
+
+    <!-- Events -->
+    <string name="scr_events_eyebrow">REMEMBRANCE</string>
+    <string name="scr_events_title">Events</string>
+    <string name="scr_events_empty">No upcoming events</string>
+    <string name="scr_event_birthday">Birthday</string>
+    <string name="scr_event_memorial">Memorial</string>
+    <string name="scr_event_today">Today</string>
+    <string name="scr_event_tomorrow">Tomorrow</string>
+    <plurals name="scr_days_until">
+        <item quantity="one">In %1$d day</item>
+        <item quantity="other">In %1$d days</item>
+    </plurals>
+    <string name="scr_turns_years">Turns %1$d</string>
+    <plurals name="scr_years_since">
+        <item quantity="one">%1$d year</item>
+        <item quantity="other">%1$d years</item>
+    </plurals>
+
+    <!-- Settings -->
+    <string name="scr_settings_eyebrow">PREFERENCES</string>
+    <string name="scr_settings_title">Settings</string>
+    <string name="scr_settings_editing">Editing</string>
+    <string name="scr_settings_mode_viewer">Viewer mode</string>
+    <string name="scr_settings_mode_editor">Editor mode</string>
+    <string name="scr_settings_mode_viewer_subtitle">Viewing only. Unlock editing to add or change people.</string>
+    <string name="scr_settings_mode_editor_subtitle">You can add, edit, and delete people and relationships.</string>
+    <string name="scr_unlock_editing">Unlock editing</string>
+    <string name="scr_lock_editing">Lock editing</string>
+    <string name="scr_unlock_dialog_title">Unlock editing?</string>
+    <string name="scr_unlock_dialog_body">Editing lets you add, edit, and delete people and relationships.</string>
+    <string name="scr_unlock_confirm">Unlock</string>
+    <string name="scr_settings_navigation">Navigation</string>
+    <string name="scr_simple_nav">Simple navigation bar</string>
+    <string name="scr_simple_nav_subtitle">Use a solid navigation bar instead of the liquid glass bar.</string>
+    <string name="scr_settings_reminders">Reminders</string>
+    <string name="scr_daily_reminders">Daily reminders</string>
+    <string name="scr_daily_reminders_subtitle">Get a notification at 9:00 on birthdays and memorials.</string>
+    <string name="scr_lunar_calendar">Lunar calendar</string>
+    <string name="scr_lunar_calendar_subtitle">Coming in v1.1</string>
+    <string name="scr_settings_data">Data</string>
+    <string name="scr_export_json">Export JSON</string>
+    <string name="scr_import_json">Import JSON</string>
+    <string name="scr_export_pdf">Export PDF</string>
+    <string name="scr_offline_privacy">Your family data stays on this device and is never sent anywhere.</string>
+    <string name="scr_permission_reminders_denied">Notifications permission is required for reminders.</string>
+    <string name="scr_import_dialog_title">Replace all data?</string>
+    <string name="scr_import_dialog_body">Importing this file will replace all existing people and relationships. This cannot be undone.</string>
+    <string name="scr_import_confirm">Replace</string>
+    <string name="scr_import_failed_title">Import failed</string>
+    <string name="scr_import_unsupported_version">This file uses an unsupported version (%1$s).</string>
+    <string name="scr_import_unknown_version">unknown</string>
+    <string name="scr_import_invalid_generic">This file is not a valid family tree backup.</string>
+    <string name="scr_import_read_failed">Could not open the selected file.</string>
+    <string name="scr_import_success">Backup imported</string>
+    <string name="scr_export_json_success">Exported JSON</string>
+    <string name="scr_export_pdf_success">Exported PDF</string>
+    <string name="scr_export_failed">Export failed</string>
+
+    <!-- Person detail -->
+    <string name="scr_detail_nickname">Nickname: %1$s</string>
+    <string name="scr_detail_sex">Sex</string>
+    <string name="scr_detail_status">Status</string>
+    <string name="scr_detail_living">Living</string>
+    <string name="scr_detail_deceased">Deceased</string>
+    <string name="scr_detail_born">Born</string>
+    <string name="scr_detail_died">Died</string>
+    <string name="scr_detail_age">Age: %1$d</string>
+    <string name="scr_detail_bio">Bio</string>
+    <string name="scr_detail_resting_place">Resting place</string>
+    <string name="scr_detail_warnings_title">Possible data issues</string>
+    <string name="scr_detail_parents">Parents</string>
+    <string name="scr_detail_partners">Partners</string>
+    <string name="scr_detail_children">Children</string>
+    <string name="scr_detail_view_in_tree">View in tree</string>
+    <string name="scr_detail_set_perspective">Set as perspective</string>
+    <string name="scr_detail_edit">Edit</string>
+    <string name="scr_detail_add_parent">Add parent</string>
+    <string name="scr_detail_add_spouse">Add spouse</string>
+    <string name="scr_detail_add_child">Add child</string>
+    <string name="scr_detail_add_sibling">Add sibling</string>
+    <string name="scr_detail_delete">Delete</string>
+
+    <!-- Warnings -->
+    <string name="scr_warning_born_after_death">Birth date is after death date</string>
+    <string name="scr_warning_child_after_parent_death">A child was born after a parent died</string>
+    <string name="scr_warning_parent_too_young">A parent is younger than 12 at the child birth</string>
+    <string name="scr_warning_parent_born_after_child">A parent was born after the child</string>
+
+    <!-- Person edit -->
+    <string name="scr_edit_section_identity">Identity</string>
+    <string name="scr_edit_section_life">Life dates</string>
+    <string name="scr_edit_section_story">Story</string>
+    <string name="scr_edit_section_relationship">Relationship</string>
+    <string name="scr_edit_title_add">Add person</string>
+    <string name="scr_edit_title_edit">Edit person</string>
+    <string name="scr_edit_title_add_parent">Add parent</string>
+    <string name="scr_edit_title_add_spouse">Add spouse</string>
+    <string name="scr_edit_title_add_child">Add child</string>
+    <string name="scr_edit_title_add_sibling">Add sibling</string>
+    <string name="scr_edit_for">For %1$s</string>
+    <string name="scr_field_given_name">Given name</string>
+    <string name="scr_field_family_name">Family name</string>
+    <string name="scr_field_nickname">Nickname</string>
+    <string name="scr_field_sex">Sex</string>
+    <string name="scr_field_living">Living</string>
+    <string name="scr_field_birth_date">Birth date</string>
+    <string name="scr_field_death_date">Death date</string>
+    <string name="scr_field_year">Year</string>
+    <string name="scr_field_month">Month</string>
+    <string name="scr_field_day">Day</string>
+    <string name="scr_field_approx">Approximate</string>
+    <string name="scr_field_resting_place">Resting place</string>
+    <string name="scr_field_bio">Bio</string>
+    <string name="scr_field_photo">Photo</string>
+    <string name="scr_field_link_kind">Relationship type</string>
+    <string name="scr_field_union_kind">Relationship status</string>
+    <string name="scr_link_biological">Biological</string>
+    <string name="scr_link_adoptive">Adoptive</string>
+    <string name="scr_link_step">Step</string>
+    <string name="scr_union_married">Married</string>
+    <string name="scr_union_partner">Partner</string>
+    <string name="scr_union_former">Former</string>
+    <string name="scr_pick_photo">Choose photo</string>
+    <string name="scr_remove_photo">Remove photo</string>
+    <string name="scr_photo_import_failed">Could not import the selected photo.</string>
+    <string name="scr_error_given_name_required">Given name is required</string>
+    <string name="scr_error_invalid_date">Enter a valid date</string>
+    <string name="scr_error_self_parent">A person cannot be their own parent.</string>
+    <string name="scr_error_cycle">This relationship would create a cycle.</string>
+    <string name="scr_error_max_biological_parents">A person cannot have more than two biological parents.</string>
+    <string name="scr_error_duplicate_link">This relationship already exists.</string>
+    <string name="scr_error_missing_person">The person or relative could not be found.</string>
+    <string name="scr_error_base_missing">The person for this relationship no longer exists.</string>
+    <string name="scr_error_save_failed">Could not save. Please try again.</string>
+
+    <!-- Delete -->
+    <string name="scr_delete_dialog_title">Delete person?</string>
+    <string name="scr_delete_dialog_body">Delete %1$s and their relationships? You can undo this right away.</string>
+    <string name="scr_deleted_snackbar">Person deleted</string>
+
+    <!-- Relation labels -->
+    <string name="relation_great_prefix">great-</string>
+    <string name="relation_parent">parent</string>
+    <string name="relation_mother">mother</string>
+    <string name="relation_father">father</string>
+    <string name="relation_grandparent">grandparent</string>
+    <string name="relation_grandmother">grandmother</string>
+    <string name="relation_grandfather">grandfather</string>
+    <string name="relation_child">child</string>
+    <string name="relation_daughter">daughter</string>
+    <string name="relation_son">son</string>
+    <string name="relation_grandchild">grandchild</string>
+    <string name="relation_granddaughter">granddaughter</string>
+    <string name="relation_grandson">grandson</string>
+    <string name="relation_sibling">sibling</string>
+    <string name="relation_sister">sister</string>
+    <string name="relation_brother">brother</string>
+    <string name="relation_half_sibling">half-sibling</string>
+    <string name="relation_half_sister">half-sister</string>
+    <string name="relation_half_brother">half-brother</string>
+    <string name="relation_niece">niece</string>
+    <string name="relation_nephew">nephew</string>
+    <string name="relation_niece_nephew">niece/nephew</string>
+    <string name="relation_grandniece">grandniece</string>
+    <string name="relation_grandnephew">grandnephew</string>
+    <string name="relation_grandniece_nephew">grandniece/nephew</string>
+    <string name="relation_aunt">aunt</string>
+    <string name="relation_uncle">uncle</string>
+    <string name="relation_aunt_uncle">aunt/uncle</string>
+    <string name="relation_cousin">%1$s cousin</string>
+    <string name="relation_ordinal_format">%1$d%2$s</string>
+    <string name="relation_ordinal_suffix_st">st</string>
+    <string name="relation_ordinal_suffix_nd">nd</string>
+    <string name="relation_ordinal_suffix_rd">rd</string>
+    <string name="relation_ordinal_suffix_th">th</string>
+    <string-array name="relation_ordinals">
+        <item>1st</item>
+        <item>2nd</item>
+        <item>3rd</item>
+        <item>4th</item>
+        <item>5th</item>
+        <item>6th</item>
+        <item>7th</item>
+        <item>8th</item>
+        <item>9th</item>
+        <item>10th</item>
+        <item>11th</item>
+        <item>12th</item>
+        <item>13th</item>
+        <item>14th</item>
+        <item>15th</item>
+        <item>16th</item>
+        <item>17th</item>
+        <item>18th</item>
+        <item>19th</item>
+        <item>20th</item>
+    </string-array>
+    <string name="relation_cousin_once_removed">%1$s once removed</string>
+    <string name="relation_cousin_twice_removed">%1$s twice removed</string>
+    <plurals name="relation_cousin_removed_times">
+        <item quantity="one">%1$s %2$d time removed</item>
+        <item quantity="other">%1$s %2$d times removed</item>
+    </plurals>
+    <string name="relation_spouse">spouse</string>
+    <string name="relation_husband">husband</string>
+    <string name="relation_wife">wife</string>
+    <string name="relation_partner">partner</string>
+    <string name="relation_ex_spouse">ex-spouse</string>
+    <string name="relation_ex_husband">ex-husband</string>
+    <string name="relation_ex_wife">ex-wife</string>
+    <string name="relation_parent_in_law">parent-in-law</string>
+    <string name="relation_mother_in_law">mother-in-law</string>
+    <string name="relation_father_in_law">father-in-law</string>
+    <string name="relation_child_in_law">child-in-law</string>
+    <string name="relation_daughter_in_law">daughter-in-law</string>
+    <string name="relation_son_in_law">son-in-law</string>
+    <string name="relation_sibling_in_law">sibling-in-law</string>
+    <string name="relation_sister_in_law">sister-in-law</string>
+    <string name="relation_brother_in_law">brother-in-law</string>
+    <string name="relation_step_parent">stepparent</string>
+    <string name="relation_stepmother">stepmother</string>
+    <string name="relation_stepfather">stepfather</string>
+    <string name="relation_step_child">stepchild</string>
+    <string name="relation_stepdaughter">stepdaughter</string>
+    <string name="relation_stepson">stepson</string>
+    <string name="relation_related_by_marriage">related by marriage</string>
+    <string name="relation_not_related">Not related</string>
+    <string name="relation_self">Self</string>
+    <string name="relation_you">You</string>
+    <string name="relation_perspective_format">Your %1$s</string>
+    <string name="relation_perspective_related_by_marriage">Related by marriage</string>
+    <string name="relation_perspective_not_related">Not related</string>
+
+    <!-- Date formatting -->
+    <string name="date_approx_format">approx. %1$s</string>
+    <string name="date_month_day">%1$s %2$d</string>
+    <string name="date_month_year">%1$s %2$d</string>
+    <string name="date_born_year">b. %1$d</string>
+    <string name="date_died_year">d. %1$d</string>
+    <string name="date_year_span">%1$d–%2$d</string>
+
+    <!-- PDF export -->
+    <string name="pdf_title">Family Tree</string>
+    <string name="pdf_empty">No family members yet.</string>
+    <string name="pdf_unknown_person">Unknown</string>
+    <string name="pdf_page_label">%1$d / %2$d</string>
+
+    <!-- Notifications -->
+    <string name="notify_channel_name">Family reminders</string>
+    <string name="notify_channel_description">Birthday and memorial reminders</string>
+    <string name="notify_birthday_title">Birthday today</string>
+    <string name="notify_birthday_body">%1$s has a birthday today</string>
+    <string name="notify_memorial_title">Memorial today</string>
+    <string name="notify_memorial_body">Today is the memorial day of %1$s</string>
+    <string name="notify_unknown_person">Unknown</string>
+</resources>
